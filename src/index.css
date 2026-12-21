@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gym-black: #0E0E0E;
+  --color-gym-charcoal: #1C1C1C;
+  --color-gym-beige: #C8A98A;
+  --color-gym-beige-hover: #B8946F;
+  --color-gym-offwhite: #F4F2EE;
+  --color-gym-white: #FFFFFF;
+  --font-sans: "Manrope", "Noto Sans Armenian", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FFFFFF;
+    color: #0E0E0E;
+    font-size: 16px;
+    line-height: 1.5;
+    scroll-behavior: auto;
+    scroll-padding-top: 64px;
+  }
+
+  @media (min-width: 768px) {
+    html {
+      scroll-padding-top: 72px;
+    }
+  }
+
+  body {
+    margin: 0;
+    background-color: #FFFFFF;
+    color: #0E0E0E;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Subtle static monochrome brand textures (no animations or transitions) */
+.texture-beige-stripes {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(200, 169, 138, 0.08) 0px,
+    rgba(200, 169, 138, 0.08) 2px,
+    transparent 2px,
+    transparent 18px
+  );
+}
+
+.texture-beige-dots {
+  background-image: radial-gradient(
+    rgba(200, 169, 138, 0.16) 1.5px,
+    transparent 1.5px
+  );
+  background-size: 18px 18px;
+}
