@@ -1,0 +1,8 @@
+{
+  "name": "The Gym Armenia",
+  "description": "Unofficial concept demo of a website for The Gym Armenia (Yerevan), prepared as a proposal. Not the official site; prices, photos and some details are placeholders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
